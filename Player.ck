@@ -1,0 +1,58 @@
+public class Player {
+    MidiMsg msg;
+
+    fun void MIDInote(int onoff, int note, int velocity) {
+        if (onoff == 0) { 128 => msg.data1; } 
+        else { 144 => msg.data1; }
+        note => msg.data2;
+        velocity => msg.data3;
+        mout.send(msg);
+    }
+
+    fun void playNote(string note, int velocity, dur duration) {
+        MIDInote(msg, 1, noteToMidi(note), velocity);
+        duration  * 6 / 7 => now;
+        MIDInote(msg, 0, noteToMidi(note), velocity);
+        duration / 7 => now;
+    }
+
+    fun void playNoteLegato(string note, int velocity, dur duration) {
+        MIDInote(msg, 1, noteToMidi(note), velocity);
+        duration => now;
+    }
+
+    fun void play(string notes[][], dur durs[][], int legato[][]) {
+        for (0 => int i; i < notes.cap(); i++) {
+            for (0 => int j; j < notes[i].cap(); j++) {
+                if (legato[i][j]) { playNoteLegato(notes[i][j], 100, durs[i][j]); }
+                else { playNote(notes[i][j], 100, durs[i][j]); }
+            }
+        }
+    }
+
+    fun int noteToMidi(string noteName) {
+        [21, 23, 12, 14, 16, 17, 19] @=> int notes[];
+        noteName.charAt(0) - 65 => int base;
+        notes[base] => int note;
+        if (base > -1 && base < 7) {
+            if (noteName.charAt(1) == '#') notes[base] + 1 => note;
+            if (noteName.charAt(1) == 's') notes[base] + 1 => note;
+            if (noteName.charAt(1) == 'b') notes[base] - 1 => note;
+            if (noteName.charAt(1) == 'f') notes[base] - 1 => note;
+        } 
+        else {
+            <<< "Illegal Note Name!!">>>;
+            return 0;
+        }
+
+        noteName.charAt(noteName.length()-1) -48 => int oct;
+
+        if (oct > -1 && oct < 10) {
+            note + 12 * oct => note;
+            return note;
+        } else {
+            <<< "Illegal Octave!!" >>>;
+            return 0;
+        } 
+    }
+}
