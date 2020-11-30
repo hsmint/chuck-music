@@ -2,6 +2,12 @@ public class Player {
     MidiMsg msg;
     MidiOut mout;
 
+    fun void setPort(int port) {
+        if (!mout.open(port)) {
+            <<< "PORT ERROR!!" >>>;
+            me.exit();
+        }
+    }
     fun void MIDInote(int onoff, int note, int velocity) {
         if (onoff == 0) { 128 => msg.data1; } 
         else { 144 => msg.data1; }
