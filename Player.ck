@@ -1,5 +1,6 @@
 public class Player {
     MidiMsg msg;
+    MidiOut mout;
 
     fun void MIDInote(int onoff, int note, int velocity) {
         if (onoff == 0) { 128 => msg.data1; } 
@@ -9,22 +10,22 @@ public class Player {
         mout.send(msg);
     }
 
-    fun void playNote(string note, int velocity, dur duration) {
-        MIDInote(msg, 1, noteToMidi(note), velocity);
+    fun void playNote(string noteName, int velocity, dur duration) {
+        MIDInote(1, noteToMidi(noteName), velocity);
         duration  * 6 / 7 => now;
-        MIDInote(msg, 0, noteToMidi(note), velocity);
+        MIDInote(0, noteToMidi(noteName), velocity);
         duration / 7 => now;
     }
 
-    fun void playNoteStaccato(string note, int velocity, dur duration) {
-        MIDInote(msg, 1, noteToMidi(note), velocity);
+    fun void playNoteStaccato(string noteName, int velocity, dur duration) {
+        MIDInote(1, noteToMidi(noteName), velocity);
         duration * 3.5 / 7 => now;
-        MIDInote(msg, 0, noteToMidi(note), velocity);
+        MIDInote(0, noteToMidi(noteName), velocity);
         duration * 3.5 / 7 => now;
     }
 
     fun void playNoteLegato(string note, int velocity, dur duration) {
-        MIDInote(msg, 1, noteToMidi(note), velocity);
+        MIDInote(1, noteToMidi(note), velocity);
         duration => now;
     }
 

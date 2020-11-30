@@ -10,7 +10,7 @@ public class BPM {
     static dur qn, dqn, en, sn, hn, dhn, fn, ten;
     
     fun void tempo(float beat) {
-        60.0 / beat :: second => qn;
+        (60.0 / beat) :: second => qn;
         qn / 2 => en;
         en / 3 => ten;
         qn * 2 => hn;
