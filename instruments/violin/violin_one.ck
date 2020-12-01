@@ -58,7 +58,7 @@ bpm.dqn + bpm.sn => dqsn;
     [fn], // 1
     [dqsn, sn, dqsn, sn],
     [dhn, sn, sn, sn, sn],
-    [qn, qn, qn],
+    [qn, qn, hn],
     [hn, qn, qn],
     [hn, en, en, en, en],
     [en, en, qn, hn],
@@ -75,7 +75,7 @@ bpm.dqn + bpm.sn => dqsn;
     [dhn, qn],
     [qn, qn, hn],
     [hn, en, en, en, en],
-    [hn, en, sn, sn, sn, sn, qn],
+    [hn, en, tn, tn, tn, tn, qn],
     [qn, qn, hn],
     [en, en, en, en, en, en, qn],
     [en, en, en, en, en, en, qn], // 24
