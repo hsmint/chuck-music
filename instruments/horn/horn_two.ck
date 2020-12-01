@@ -52,7 +52,7 @@ bpm.ten => ten;
     [fn * 3],
     [fn],
     [qn, qn, hn],
-    [ten, ten, ten, ten, ten, ten, en, en, en, en, en, en],
+    [ten, ten, ten, ten, ten, ten, ten, ten, ten, ten, ten, ten],
     [qn, qn, hn],
     [fn * 6],
     [fn],
