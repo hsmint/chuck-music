@@ -45,6 +45,12 @@ public class Player {
         MIDInote(0, noteToMidi(noteName), velocity);
     }
 
+    fun void playDifferentNoteLegato(string noteName, int velocity, dur duration) {
+        MIDInote(1, noteToMidi(noteName), velocity);
+        duration => now;
+        MIDInote(0, noteToMidi(noteName), velocity);
+    }
+
     fun void play(string notes[][], dur durs[][], int legato[][], int staccato[][]) {
         for (0 => int i; i < notes.cap(); i++) {
             for (0 => int j; j < notes[i].cap(); j++) {
@@ -52,6 +58,7 @@ public class Player {
                     if (legato[i][j] == 1) { playNoteLegato(notes[i][j], 100, durs[i][j]); }
                     else if (legato[i][j] == 2) { playNoteLegatoBetween(notes[i][j], 100, durs[i][j]); }
                     else if (legato[i][j] == 3) { playNoteLegatoLast(notes[i][j], 100, durs[i][j]); }
+                    else if (legato[i][j] == 4) { playDifferentNoteLegato(notes[i][j], 100, durs[i][j]); }
                 }
                 else if (staccato[i][j]) { playNoteStaccato(notes[i][j], 100, durs[i][j]); }
                 else { playNote(notes[i][j], 100, durs[i][j]); }
