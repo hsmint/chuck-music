@@ -2,10 +2,9 @@ Player p;
 
 p.setPort(1);
 
-
 // tempo duration
-dur tn, en, qn, hn, dhn, fn, ten;
 BPM bpm;
+dur tn, en, qn, hn, dhn, fn, ten;
 bpm.tn => tn;
 bpm.en => en;
 bpm.qn => qn;
@@ -13,8 +12,6 @@ bpm.hn => hn;
 bpm.dhn => dhn;
 bpm.fn => fn;
 bpm.ten => ten;
-
-
 
 [
     ["00"],
