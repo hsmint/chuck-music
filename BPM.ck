@@ -2,6 +2,7 @@ public class BPM {
     // qn - 4분음표 (1박)
     // en - 8분음표 (0.5박)
     // sn - 16분음표 (0.25박)
+    // tn - 32분음표 (0.225박)
     // hn - 2분음표 (2박)
     // dhn - 점2분음표 (3박)
     // fn - 온음표 (4박)
@@ -16,6 +17,7 @@ public class BPM {
         qn * 2 => hn;
         qn * 4 => fn;
         qn / 4 => sn;
+        qn / 8 => tn;
         qn + en => dqn;
         qn + hn => dhn;
     } 
