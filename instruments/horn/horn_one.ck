@@ -1,5 +1,5 @@
 Player p;
-p.setPort(0);
+p.setPort(3);
 
 // tempo duration
 BPM bpm;
@@ -87,6 +87,31 @@ bpm.ten => ten;
     [0],
     [0, 0, 0]
 ] @=> int legato[][];
+
+[
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0, 0, 0],
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+    [0, 0, 0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0],
+    [0, 0, 0]
+] @=> int staccato[][];
 
 // play sound
 p.play(notes,durs,legato,staccato);
