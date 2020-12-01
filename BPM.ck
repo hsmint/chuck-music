@@ -8,7 +8,7 @@ public class BPM {
     // fn - 온음표 (4박)
     // dqn - 점4분음표(1.5박)
     // ten(triple eighth note)- 셋잇단음표(0.5/3 박)
-    static dur qn, dqn, en, sn, hn, dhn, fn, ten;
+    static dur qn, dqn, en, sn, hn, dhn, fn, tn, ten;
     
     fun void tempo(float beat) {
         (60.0 / beat) :: second => qn;
