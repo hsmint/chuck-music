@@ -12,7 +12,8 @@ public class Player {
         if (onoff == 0) { 128 => msg.data1; } 
         else { 144 => msg.data1; }
         note => msg.data2;
-        velocity => msg.data3;
+        if (note == -1) { 0 => msg.data3; }
+        else { velocity => msg.data3; }
         mout.send(msg);
     }
 
@@ -59,6 +60,7 @@ public class Player {
     }
 
     fun int noteToMidi(string noteName) {
+        if (noteName == "00") { return -1; }
         [21, 23, 12, 14, 16, 17, 19] @=> int notes[];
         noteName.charAt(0) - 65 => int base;
         notes[base] => int note;
