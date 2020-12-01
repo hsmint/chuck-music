@@ -12,7 +12,7 @@ public class BPM {
     fun void tempo(float beat) {
         (60.0 / beat) :: second => qn;
         qn / 2 => en;
-        en / 3 => ten;
+        qn / 3 => ten;
         qn * 2 => hn;
         qn * 4 => fn;
         qn / 4 => sn;
