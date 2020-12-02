@@ -1,9 +1,10 @@
 Player p;
 
-p.setPort(4);
+p.setPort(5);
 
 // tempo duration
 BPM bpm;
+bpm.tempo(65);
 dur tn, en, qn, hn, dhn, fn, ten;
 bpm.tn => tn;
 bpm.en => en;
@@ -35,7 +36,7 @@ bpm.ten => ten;
     ["C4"],
     ["C5"],
     ["G4"],
-    ["E4", "00", "00"]
+    ["F4", "00", "00"]
 ] @=> string notes[][];
 
 [
