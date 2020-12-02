@@ -36,7 +36,7 @@ bpm.ten => ten;
     ["B3"],
     ["C4", "A3"],
     ["G3"],
-    ["F3", "00", "00", "F3", "F3", "F3", "F3", "F3"]
+    ["F3", "00"]
 ] @=> string notes[][];
 
 [
@@ -60,7 +60,7 @@ bpm.ten => ten;
     [fn],
     [hn, hn],
     [fn],
-    [qn, qn, ten, ten, ten, ten, ten, ten]
+    [qn, qn]
 ] @=> dur durs[][];
 
 [
@@ -84,7 +84,7 @@ bpm.ten => ten;
     [4],
     [4, 4],
     [0],
-    [0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0]
 ] @=> int legato[][];
 
 [
@@ -108,7 +108,7 @@ bpm.ten => ten;
     [0],
     [0, 0],
     [0],
-    [0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0]
 ] @=> int staccato[][];
 
 // play sound
