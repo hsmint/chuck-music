@@ -26,9 +26,9 @@ public class Player {
 
     fun void playNoteStaccato(string noteName, int velocity, dur duration) {
         MIDInote(1, noteToMidi(noteName), velocity);
-        duration * 3.5 / 7 => now;
+        duration * 2 / 7 => now;
         MIDInote(0, noteToMidi(noteName), velocity);
-        duration * 3.5 / 7 => now;
+        duration * 5 / 7 => now;
     }
 
     fun void playNoteLegato(string noteName, int velocity, dur duration) {
