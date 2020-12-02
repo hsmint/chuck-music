@@ -31,6 +31,13 @@ public class Player {
         duration * 5 / 7 => now;
     }
 
+    fun void playNoteSmoothStaccato(string noteName, int velocity, dur duration) {
+        MIDInote(1, noteToMidi(noteName), velocity);
+        duration * 4 / 7 => now;
+        MIDInote(0, noteToMidi(noteName), velocity);
+        duration * 3 / 7 => now;
+    }
+
     fun void playNoteLegato(string noteName, int velocity, dur duration) {
         MIDInote(1, noteToMidi(noteName), velocity);
         duration => now;
@@ -60,7 +67,10 @@ public class Player {
                     else if (legato[i][j] == 3) { playNoteLegatoLast(notes[i][j], 100, durs[i][j]); }
                     else if (legato[i][j] == 4) { playDifferentNoteLegato(notes[i][j], 100, durs[i][j]); }
                 }
-                else if (staccato[i][j]) { playNoteStaccato(notes[i][j], 100, durs[i][j]); }
+                else if (staccato[i][j]) { 
+                    if (staccato[i][j] == 1) { playNoteStaccato(notes[i][j], 100, durs[i][j]); }
+                    else if (staccato[i][j] == 2) { playNoteSmoothStaccato(notes[i][j], 100, durs[i][j]); }
+                }
                 else { playNote(notes[i][j], 100, durs[i][j]); }
             }
         }
