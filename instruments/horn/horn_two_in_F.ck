@@ -1,6 +1,6 @@
 Player p;
 
-p.setPort(5);
+p.setPort(9);
 
 // tempo duration
 BPM bpm;
