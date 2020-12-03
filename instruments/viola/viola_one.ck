@@ -1,6 +1,6 @@
 BPM bpm;
 Player p;
-p.setPort(5);
+p.setPort(6);
 bpm.tempo(65);
 
 dur qn, dqn, en, sn, hn, dhn, fn, ten;
