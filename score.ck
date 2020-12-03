@@ -16,6 +16,7 @@ Machine.add(me.dir() + "/instruments/horn/horn_two_in_F.ck");
 Machine.add(me.dir() + "/instruments/contrabass/init.ck");
 Machine.add(me.dir() + "/instruments/oboe/oboe_one.ck");
 Machine.add(me.dir() + "/instruments/oboe/oboe_two.ck");
+Machine.add(me.dir() + "/instruments/flute/init.ck");
 bpm.fn * 22 => now;
 Machine.add(me.dir() + "/instruments/piano/piano_left/high.ck");
 Machine.add(me.dir() + "/instruments/piano/piano_left/low_one.ck");
