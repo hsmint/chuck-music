@@ -11,7 +11,7 @@
 <p align="center">
   <a href="#demo">Demo</a> ·
   <a href="#how-it-works">How it works</a> ·
-  <a href="#getting-started">Getting started</a> ·
+  <a href="#get-started">Get started</a> ·
   <a href="#midi-ports">MIDI ports</a> ·
   <a href="#writing-a-part">Writing a part</a> ·
   <a href="#team-and-credits">Credits</a>
@@ -38,7 +38,7 @@ single piano instrument.
 - **Pitch notation** — Write pitches as note names with octave numbers, including sharps and flats.
 - **Per-note expression** — Set velocity, tie a pitch across events, or choose how long to hold each note before release.
 
-## Getting started
+## Get Started
 
 ### Prerequisites
 
