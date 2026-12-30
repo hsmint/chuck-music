@@ -211,5 +211,5 @@ Our three-person team (음악하는 척) divided the orchestra by section.
 | Contributor | Contributions |
 | --- | --- |
 | **[Taewan Park](https://github.com/Taewan-P)** | Built the `Player` and `BPM` classes and the score loader. Wrote the violin II, viola, cello, contrabass, and horn parts. Made the final velocity and balance adjustments across the orchestra. |
-| **[James Hong](https://github.com/hsmint)** | Wrote the bassoon, oboe, horn, and violin I parts. Added the flute to the score, set up the MIDI port assignments, and added thirty-second notes to `BPM`. |
-| **Jinwoong** | Wrote both hands of the piano part and the flute part. Added dotted eighth notes to `BPM`. |
+| **[Seok Min Hong](https://github.com/hsmint)** | Wrote the bassoon, oboe, horn, and violin I parts. Added the flute to the score, set up the MIDI port assignments, and added thirty-second notes to `BPM`. |
+| **[Jinwoong](https://github.com/dart-bird)** | Wrote both hands of the piano part and the flute part. Added dotted eighth notes to `BPM`. |
